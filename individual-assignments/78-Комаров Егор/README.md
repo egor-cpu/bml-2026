@@ -29,7 +29,7 @@
 
 ## Запуск
 
-Проверено на Python 3.13 и scikit-learn 1.9. Полное выполнение занимает около 7 минут на двух ядрах.
+Проверено на Python 3.13 и scikit-learn 1.9.
 
 ```bash
 python -m pip install numpy pandas matplotlib scipy scikit-learn joblib
